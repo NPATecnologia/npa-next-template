@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+/* Tokens da NPA Tecnologia (brand/npa/BRAND.md): fundo surface-0 e ciano primário. */
+@theme {
+  --color-surface-0: #070912;
+  --color-surface-1: #0d1120;
+  --color-primary: #00d4ff;
+  --color-ink: #e6edf7;
+  --color-muted: #8a96ad;
+  --font-sans: var(--font-outfit), system-ui, sans-serif;
+  --font-mono: var(--font-mono-npa), ui-monospace, monospace;
+}
+
+body {
+  background: var(--color-surface-0);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
